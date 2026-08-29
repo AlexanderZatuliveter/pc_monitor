@@ -1,8 +1,9 @@
-from http.server import BaseHTTPRequestHandler, HTTPServer
 import json
-from threading import Thread
-import time
 import math
+import time
+from http.server import BaseHTTPRequestHandler, HTTPServer
+from threading import Thread
+
 from PIL import Image, ImageDraw, ImageFont
 
 # Загрузка системных шрифтов DejaVu

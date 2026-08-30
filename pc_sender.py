@@ -54,7 +54,7 @@ def get_active_network_interface():
 
 # Определяем интерфейс при старте
 wifi_iface = get_active_network_interface()
-print(f'Используется сетевой интерфейс: {wifi_iface}')
+# print(f'Используется сетевой интерфейс: {wifi_iface}')
 
 prev_time = time.time()
 prev_disk = psutil.disk_io_counters()
@@ -124,15 +124,15 @@ while True:
             method='POST',
         )
 
-        with urllib.request.urlopen(req, timeout=3) as response:
-            if response.status == 200:
-                print(f'Метрики отправлены: {data}')
+        # with urllib.request.urlopen(req, timeout=3) as response:
+        #     if response.status == 200:
+        #         print(f'Метрики отправлены: {data}')
 
         time.sleep(1)
 
     except Exception as e:
-        print(f'Ошибка связи ({e}). Повторная попытка через 3 сек...')
+        # print(f'Ошибка связи ({e}). Повторная попытка через 3 сек...')
         time.sleep(3)
     except KeyboardInterrupt:
-        print('\nОтправка остановлена.')
+        # print('\nОтправка остановлена.')
         break

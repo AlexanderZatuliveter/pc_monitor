@@ -21,3 +21,4 @@ def get_active_network_interface():
             return iface
 
     return None
+

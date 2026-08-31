@@ -71,7 +71,7 @@ def format_row(key, stats):
         return f"RAM   {used:.1f}/{_fmt_total_gb(total)}G"
     if key == 'disk':
         disk = stats.get('disk') or {}
-        return f"Disk  {disk.get('busy_percent', 0):>3}% {disk.get('used_percent', 0):>3}%"
+        return f"Disk {disk.get('busy_percent', 0):>3}% {disk.get('used_percent', 0):>3}%"
     wifi = stats.get('wifi') or {}
     return f"Wifi {wifi.get('mbps', 0):>3}M {wifi.get('quality', 0):>3}%"
 

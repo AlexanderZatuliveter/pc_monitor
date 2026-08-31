@@ -1,9 +1,18 @@
 import time
 
 
+DEFAULT_STATS = {
+    'cpu': {'percent': 0, 'temp': None},
+    'gpu': {'percent': 0, 'temp': None},
+    'ram': {'used_gb': 0.0, 'total_gb': 0.0},
+    'disk': {'busy_percent': 0, 'used_percent': 0},
+    'wifi': {'mbps': 0, 'quality': 0},
+}
+
+
 class MetricsState:
     def __init__(self):
-        self.stats = {'cpu': 0, 'gpu': 0, 'ram': 0, 'disk': 0, 'wifi': 0}
+        self.stats = dict(DEFAULT_STATS)
         self.last_received = 0
 
     def update(self, stats):

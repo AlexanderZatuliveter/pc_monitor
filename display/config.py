@@ -9,7 +9,7 @@ BACKGROUND_COLOR = (18, 20, 28)
 
 FONT_LARGE_PATH = '/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf'
 FONT_SMALL_PATH = '/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf'
-FONT_LARGE_SIZE = 28.25
+FONT_LARGE_SIZE = 23
 FONT_SMALL_SIZE = 22
 
 FB_BPP_PATH = '/sys/class/graphics/fb0/bits_per_pixel'
@@ -18,16 +18,16 @@ DEFAULT_BPP = 32
 
 USAGE_SQUARE = '■'
 NOT_USAGE_SQUARE = '□'
-BAR_X = 260
-LABEL_X = 30
+BAR_X = 250
+LABEL_X = 18
 
 DISCONNECTED_COLOR = (75, 75, 255)
 WAITING_COLOR = (120, 120, 120)
 
 METRICS = [
-    ('cpu', 'CPU: ', (100, 140, 239), 45),
-    ('gpu', 'GPU: ', (207, 98, 77), 95),
-    ('ram', 'RAM: ', (126, 171, 239), 145),
-    ('disk', 'Disk:', (70, 169, 116), 195),
-    ('wifi', 'WiFi:', (190, 126, 190), 245),
+    ('cpu', (100, 140, 239), 45),
+    ('gpu', (207, 98, 77), 95),
+    ('ram', (126, 171, 239), 145),
+    ('disk', (70, 169, 116), 195),
+    ('wifi', (190, 126, 190), 245),
 ]

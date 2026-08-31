@@ -68,12 +68,12 @@ def format_row(key, stats):
         ram = stats.get('ram') or {}
         used = ram.get('used_gb') or 0
         total = ram.get('total_gb') or 0
-        return f"RAM {used:.1f}/{_fmt_total_gb(total)}G"
+        return f"RAM   {used:.1f}/{_fmt_total_gb(total)}G"
     if key == 'disk':
         disk = stats.get('disk') or {}
-        return f"DSK  {disk.get('busy_percent', 0):>3}% {disk.get('used_percent', 0):>3}%"
+        return f"Disk  {disk.get('busy_percent', 0):>3}% {disk.get('used_percent', 0):>3}%"
     wifi = stats.get('wifi') or {}
-    return f"WIFI {wifi.get('mbps', 0):>3}M {wifi.get('quality', 0):>3}%"
+    return f"Wifi {wifi.get('mbps', 0):>3}M {wifi.get('quality', 0):>3}%"
 
 
 def bar_percent(key, stats):

@@ -9,7 +9,7 @@ BACKGROUND_COLOR = (18, 20, 28)
 
 FONT_LARGE_PATH = '/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf'
 FONT_SMALL_PATH = '/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf'
-FONT_LARGE_SIZE = 23
+FONT_LARGE_SIZE = 25
 FONT_SMALL_SIZE = 22
 
 FB_BPP_PATH = '/sys/class/graphics/fb0/bits_per_pixel'
